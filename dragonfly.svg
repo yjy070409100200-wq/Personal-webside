@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 140" fill="none" stroke="#1f4265">
+ <defs>
+  <linearGradient id="haze" x1="0" y1="1" x2="1" y2="0">
+    <stop stop-color="#285280" stop-opacity=".6"/><stop offset=".52" stop-color="#9ebad0" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/>
+  </linearGradient>
+  <g id="wing" stroke-width="1.4">
+   <path d="M128 54C147 48 196 8 229 9C249 10 231 25 218 32C194 44 147 51 128 54Z" fill="url(#haze)"/>
+   <path d="M126 58C150 53 176 46 200 49C226 52 242 61 228 67C208 74 152 60 126 58Z" fill="url(#haze)"/>
+   <g stroke-width=".76">
+    <path d="M128 54Q205 27 232 12M143 51L198 36L228 21M160 46Q180 34 209 24M130 57Q212 53 233 62M155 56L202 64L228 65M180 55L198 50M165 56L186 50M170 59L182 63M203 57L217 65"/>
+    <path d="M167 31L174 36L172 43M175 26L182 32L186 41M181 22L192 29L194 39M192 17L202 25L204 36M202 14L210 22L214 32M214 11L221 22L225 27M219 52L210 59L206 65M199 51L191 56L190 63M180 51L173 55L171 61M161 52L156 55L155 60M222 55L224 61L221 67"/>
+   </g>
+   <path d="M208 13L218 11" stroke-width="3"/>
+  </g>
+ </defs>
+ <g transform="rotate(-12 125 58)">
+ <use href="#wing"/><use href="#wing" transform="translate(250 0) scale(-1 1)"/>
+ <g fill="#1f4265">
+ <circle cx="121" cy="40" r="3.6"/><circle cx="129" cy="40" r="3.6"/><ellipse cx="125" cy="54" rx="4.6" ry="11"/>
+ <path d="M123 64L124 121L125 126L126 121L127 64Z"/>
+ </g>
+ <path d="M123 71H127M123 79H127M123 87H127M123 95H127M123 103H127M123 111H127" stroke="white"/>
+ </g>
+</svg>

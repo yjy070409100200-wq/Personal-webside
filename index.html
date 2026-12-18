@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dream Courtyard · Julia Yang</title>
+  <meta name="description" content="Explore Julia Yang’s interactive artworks and digital installations in a courtyard of water and light.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="Regular.woff" as="font" type="font/woff" crossorigin>
+  <script src="water.js" defer></script>
+  <script src="court.js" defer></script>
+</head>
+<body>
+  <main id="garden">
+    <div id="pond" aria-hidden="true">
+      <canvas id="water"></canvas>
+      <div class="mist"></div>
+      <div id="lights"></div>
+    </div>
+    <div class="fabric left"><canvas></canvas></div>
+    <div class="fabric right"><canvas></canvas></div>
+    <header>
+      <button id="home" aria-label="Julia Yang — Home"><img src="mark.svg" alt="">Julia Yang</button>
+      <nav>
+        <button id="works" data-zh="作品">Works</button>
+        <button id="about" data-zh="关于">About</button>
+        <button id="sound" aria-pressed="false" aria-label="Sound">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span id="soundLabel">Sound off</span>
+        </button>
+      </nav>
+    </header>
+    <section id="cover">
+      <div class="title">
+        <img src="dragonfly.svg" alt="" class="fly">
+        <h1 data-zh="梦中庭院"><em>Dream</em> Courtyard</h1>
+        <p data-zh="交互艺术与数字装置">Interactive Art &amp; Digital Installation</p>
+      </div>
+      <button id="draw">
+        <span class="track"><span class="grip">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 10Q28 28 16 30Q28 32 30 50Q32 32 44 30Q32 28 30 10Z" fill="currentColor"/><path d="M19 17L41 43M19 43L41 17" stroke="currentColor" stroke-width=".75"/></svg>
+        </span></span>
+        <span data-zh="向两侧拖开纱帘">Drag to open</span>
+      </button>
+    </section>
+    <section id="gallery" inert>
+      <h2 data-zh="精选作品">Selected Works</h2>
+      <div class="pieces"></div>
+      <button id="closeCurtain" data-zh="合上纱帘">Close curtains</button>
+    </section>
+    <footer>
+      <span>© 2026 Julia Yang</span>
+      <div id="language"><button lang="en" aria-pressed="true">EN</button><span>/</span><button lang="zh" aria-pressed="false">中文</button></div>
+    </footer>
+  </main>
+  <dialog aria-labelledby="heading">
+    <button id="dismiss" aria-label="Close">×</button>
+    <div id="detail"></div>
+    <button id="next">Next work</button>
+  </dialog>
+</body>
+</html>
